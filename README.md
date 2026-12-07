@@ -12,6 +12,8 @@ few files that only work at the top of the host:
 - `llms.txt`: a short plain list of the sites for AI answer engines; each site has its own with more detail.
 - `index.html`: an instant redirect to https://vadneyk.github.io/portfolio/, with a list of the sites for
   anyone whose browser does not follow it.
+- `personal-tools/`: the home page and privacy policy that Google asks for on the consent screen of his own
+  Google sign-in (GCP project kentaro-personal-tools). Not indexed, not in the sitemap.
 - `404.html`: the page shown for an address that does not exist.
 - `e72f642df69795931faca64c89f7d45b.txt`: the IndexNow key. Bing (and so Copilot) and other IndexNow engines accept
   URL updates for any site under vadneyk.github.io from `tools/indexnow.py` in the hub, which names this file.

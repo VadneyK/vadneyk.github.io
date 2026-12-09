@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found</title>
 <meta name="robots" content="noindex">
+<script>
+// Sites that moved to Open Scripture Systems keep their deep links: same path on the new host.
+(function () {
+  var p = location.pathname;
+  if (/^\/(chapter-and-verse|the-way)(\/|$)/.test(p)) location.replace("https://open-scripture-systems.github.io" + p + location.search + location.hash);
+})();
+</script>
 <style>
 :root { --bg: #f6f5f2; --fg: #1d1d1b; --link: #1f5fa8; color-scheme: light; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #151514; --fg: #ecebe7; --link: #8ab8f0; color-scheme: dark; } }
@@ -22,9 +29,9 @@ a { color: var(--link); }
 <li><a href="https://vadneyk.github.io/portfolio/">Kentaro Vadney: projects and work</a></li>
 <li><a href="https://vadneyk.github.io/internships/">How to Find Internships</a></li>
 <li><a href="https://vadneyk.github.io/student-job-toolkit/">Student Job Kit</a></li>
-<li><a href="https://vadneyk.github.io/chapter-and-verse/">chapter-and-verse</a></li>
+<li><a href="https://open-scripture-systems.github.io/chapter-and-verse/">chapter-and-verse</a></li>
 <li><a href="https://open-scripture-systems.github.io/">Word of God Workshop (みことば工房)</a></li>
-<li><a href="https://vadneyk.github.io/the-way/">The Way</a></li>
+<li><a href="https://open-scripture-systems.github.io/the-way/">The Way</a></li>
 </ul>
 </main>
 </body>
